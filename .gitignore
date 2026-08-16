@@ -1,0 +1,11 @@
+# Secrets & env — jangan pernah di-commit
+bot.env
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
